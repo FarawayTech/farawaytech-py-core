@@ -23,7 +23,7 @@ dev = [
     "flake8>=4.0.1",
     "mypy>=0.961",
     "pytest>=7.1.2",
-    "pre-commit>=2.19.0"
+    "pre-commit>=4.3.0"
 ]
 
 [tool.setuptools]
